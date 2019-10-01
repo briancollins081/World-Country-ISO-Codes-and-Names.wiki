@@ -1,1 +1,1 @@
-<small>Created with <span style="color:red;">&hearts;</span> by ABC &copy; 2019</small>
+Created with <span style="color:red;">&hearts;</span> by ABC &copy; 2019
